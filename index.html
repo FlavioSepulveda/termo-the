@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Termo Lexicon — Descubra a Palavra e seu Significado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="header-left">
+            <span class="badge" id="attempts">Tentativas: 0/6</span>
+            <span class="badge streak" id="streak" title="Sequência de vitórias">🔥 0</span>
+        </div>
+
+        <h1>TERMO <span class="subtitle">LEXICON</span></h1>
+
+        <div class="header-right">
+            <button id="hint-btn" class="icon-btn" title="Revelar classe gramatical">💡 Dica</button>
+            <button id="new-game-btn" class="primary-btn">Novo Jogo</button>
+        </div>
+    </header>
+
+    <!-- ÁREA PRINCIPAL: TABULEIRO À ESQUERDA + SIGNIFICADO À DIREITA -->
+    <main class="game-layout">
+
+        <!-- COLUNA 1: TABULEIRO E TECLADO -->
+        <section class="board-section">
+            <div id="clue-banner" class="clue-banner hidden"></div>
+            <div id="board" aria-label="Tabuleiro de letras"></div>
+            <div id="keyboard" aria-label="Teclado virtual"></div>
+        </section>
+
+        <!-- COLUNA 2: PAINEL DE SIGNIFICADO (AO LADO DO TABULEIRO) -->
+        <aside class="dictionary-panel" aria-live="polite">
+            <div class="dict-header">
+                <span class="dict-tag">📖 Dicionário da Partida</span>
+                <span id="discovered-count" class="dict-count">0 descobertas</span>
+            </div>
+
+            <!-- Estado bloqueado (enquanto não descobre a palavra) -->
+            <div id="meaning-locked" class="meaning-locked">
+                <div class="lock-icon">🔒</div>
+                <h2>Palavra Oculta</h2>
+                <p>Descubra a palavra secreta de <strong>5 letras</strong> no tabuleiro para desbloquear sua definição, classe gramatical e exemplo de uso.</p>
+            </div>
+
+            <!-- Estado revelado (quando acerta ou finaliza a rodada) -->
+            <div id="meaning-card" class="meaning-card hidden">
+                <div class="word-title-row">
+                    <h2 id="dict-word">SAGAZ</h2>
+                    <span id="dict-pos" class="pos-tag">adjetivo</span>
+                </div>
+                <p id="dict-definition" class="dict-definition"></p>
+                <blockquote id="dict-example" class="dict-example"></blockquote>
+            </div>
+
+            <!-- Histórico de palavras já descobertas -->
+            <div class="history-box">
+                <h3>Palavras Descobertas</h3>
+                <div id="history-list" class="history-list">
+                    <span class="empty-history">Nenhuma palavra descoberta ainda.</span>
+                </div>
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- NOTIFICAÇÃO FLUTUANTE -->
+    <div id="message" role="status"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

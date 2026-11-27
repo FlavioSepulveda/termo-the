@@ -1,0 +1,509 @@
+/* ==========================================================================
+   1. VARIÁVEIS E RESET GLOBAL
+   ========================================================================== */
+:root {
+    --bg-main: #121213;
+    --bg-panel: #1a1a1d;
+    --bg-card: #222226;
+    --border-color: #3a3a3c;
+    --text-primary: #ffffff;
+    --text-muted: #9ca3af;
+
+    --color-correct: #538d4e;
+    --color-present: #b59f3b;
+    --color-absent: #3a3a3c;
+    --color-accent: #6aa864;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100dvh;
+    padding: 12px 16px 24px;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* ==========================================================================
+   2. CABEÇALHO
+   ========================================================================== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 960px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+.header-left,
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+h1 .subtitle {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--color-accent);
+    vertical-align: middle;
+    border: 1px solid var(--color-correct);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.badge {
+    font-size: 13px;
+    color: var(--text-muted);
+    background: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.badge.streak {
+    color: #fbbf24;
+}
+
+.primary-btn,
+.icon-btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 13px;
+    transition: transform 0.1s, background-color 0.2s, opacity 0.2s;
+}
+
+.primary-btn {
+    background-color: var(--color-correct);
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: var(--color-accent);
+}
+
+.icon-btn {
+    background-color: var(--bg-panel);
+    color: #fde047;
+    border: 1px solid var(--border-color);
+}
+
+.icon-btn:hover:not(:disabled) {
+    background-color: #27272a;
+}
+
+.icon-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* ==========================================================================
+   3. LAYOUT PRINCIPAL (TABULEIRO + PAINEL LATERAL)
+   ========================================================================== */
+.game-layout {
+    display: grid;
+    grid-template-columns: minmax(310px, 460px) minmax(290px, 380px);
+    gap: 28px;
+    align-items: start;
+    justify-content: center;
+    width: 100%;
+    max-width: 960px;
+}
+
+.board-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.clue-banner {
+    background: rgba(181, 159, 59, 0.16);
+    border: 1px solid var(--color-present);
+    color: #fde68a;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ==========================================================================
+   4. TABULEIRO E BLOCOS DE LETRAS
+   ========================================================================== */
+#board {
+    display: grid;
+    grid-template-rows: repeat(6, 1fr);
+    gap: 6px;
+    margin-bottom: 20px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+}
+
+.row.shake {
+    animation: shake 0.4s ease;
+}
+
+.tile {
+    width: 58px;
+    height: 58px;
+    border: 2px solid var(--border-color);
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: 800;
+    text-transform: uppercase;
+    user-select: none;
+    transition: transform 0.2s, background-color 0.3s, border-color 0.3s;
+}
+
+.tile.filled {
+    border-color: #6e7073;
+    animation: pop 0.12s ease;
+}
+
+.tile.correct {
+    background-color: var(--color-correct);
+    border-color: var(--color-correct);
+}
+
+.tile.present {
+    background-color: var(--color-present);
+    border-color: var(--color-present);
+}
+
+.tile.absent {
+    background-color: var(--color-absent);
+    border-color: var(--color-absent);
+}
+
+.tile.reveal {
+    animation: flip 0.5s ease forwards;
+}
+
+.tile.win-bounce {
+    animation: bounce 0.5s ease;
+}
+
+/* ==========================================================================
+   5. TECLADO VIRTUAL
+   ========================================================================== */
+#keyboard {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    width: 100%;
+    max-width: 460px;
+}
+
+.keyboard-row {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.key {
+    background-color: #818384;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    height: 48px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    flex: 1;
+    max-width: 42px;
+    text-transform: uppercase;
+    user-select: none;
+    transition: background-color 0.2s, transform 0.08s;
+}
+
+.key:hover {
+    background-color: #9a9a9c;
+}
+
+.key:active {
+    transform: scale(0.94);
+}
+
+.key.wide {
+    max-width: 66px;
+    font-size: 12px;
+}
+
+.key.correct { background-color: var(--color-correct); }
+.key.present { background-color: var(--color-present); }
+.key.absent  { background-color: var(--color-absent); }
+
+/* ==========================================================================
+   6. PAINEL LATERAL DE DICIONÁRIO / SIGNIFICADO
+   ========================================================================== */
+.dictionary-panel {
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.dict-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+.dict-tag {
+    font-size: 13px;
+    font-weight: 700;
+    color: #e5e7eb;
+}
+
+.dict-count {
+    font-size: 12px;
+    color: var(--color-accent);
+    font-weight: 600;
+}
+
+/* Estado bloqueado */
+.meaning-locked {
+    background-color: var(--bg-card);
+    border: 1px dashed var(--border-color);
+    border-radius: 10px;
+    padding: 24px 16px;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+.lock-icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.meaning-locked h2 {
+    font-size: 17px;
+    color: #e5e7eb;
+    margin-bottom: 6px;
+}
+
+.meaning-locked p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Cartão com o significado revelado */
+.meaning-card {
+    background: linear-gradient(145deg, #1f2922, #1c1c20);
+    border: 1px solid var(--color-correct);
+    border-radius: 10px;
+    padding: 16px;
+    animation: fadeInSlide 0.4s ease;
+}
+
+.word-title-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.word-title-row h2 {
+    font-size: 26px;
+    letter-spacing: 2px;
+    color: #86efac;
+}
+
+.pos-tag {
+    font-size: 12px;
+    font-style: italic;
+    color: #fde68a;
+    background: rgba(181, 159, 59, 0.2);
+    border: 1px solid rgba(181, 159, 59, 0.4);
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+
+.dict-definition {
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: #f3f4f6;
+    margin-bottom: 12px;
+}
+
+.dict-example {
+    font-size: 13px;
+    line-height: 1.45;
+    color: #d1d5db;
+    border-left: 3px solid var(--color-correct);
+    padding-left: 10px;
+    font-style: italic;
+}
+
+/* Histórico de palavras já descobertas */
+.history-box h3 {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.history-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    max-height: 130px;
+    overflow-y: auto;
+}
+
+.empty-history {
+    font-size: 12.5px;
+    color: #6b7280;
+    font-style: italic;
+}
+
+.history-chip {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    color: #e5e7eb;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.history-chip:hover {
+    border-color: var(--color-accent);
+    background-color: #27332a;
+}
+
+/* ==========================================================================
+   7. TOAST DE MENSAGENS E ANIMAÇÕES
+   ========================================================================== */
+#message {
+    position: fixed;
+    top: 74px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #f9fafb;
+    color: #111827;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    transition: opacity 0.25s;
+    pointer-events: none;
+    z-index: 100;
+}
+
+#message.show {
+    opacity: 1;
+}
+
+@keyframes pop {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.12); }
+    100% { transform: scale(1); }
+}
+
+@keyframes flip {
+    0%   { transform: rotateX(0); }
+    50%  { transform: rotateX(90deg); }
+    100% { transform: rotateX(0); }
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-6px); }
+    40%, 80% { transform: translateX(6px); }
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    40%      { transform: translateY(-12px); }
+    70%      { transform: translateY(-4px); }
+}
+
+@keyframes fadeInSlide {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   8. RESPONSIVIDADE (TABLETS E CELULARES)
+   ========================================================================== */
+@media (max-width: 820px) {
+    .game-layout {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        gap: 20px;
+    }
+
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    h1 {
+        order: -1;
+        width: 100%;
+        margin-bottom: 4px;
+    }
+}
+
+@media (max-width: 400px) {
+    .tile {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+    }
+
+    .key {
+        height: 44px;
+        font-size: 12px;
+    }
+}

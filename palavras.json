@@ -1,0 +1,1187 @@
+{
+  "dictionary": [
+    {
+      "word": "ABRIR",
+      "pos": "verbo",
+      "meaning": "Descerrar, destampar ou desobstruir algo que estava fechado; iniciar ou inaugurar uma atividade.",
+      "example": "“Ele decidiu abrir a janela para deixar o vento fresco entrar na sala.”"
+    },
+    {
+      "word": "AFETO",
+      "pos": "substantivo",
+      "meaning": "Sentimento terno de carinho, amizade, simpatia ou apego profundo por alguém ou algo.",
+      "example": "“O reencontro após anos de distância foi marcado por muito afeto.”"
+    },
+    {
+      "word": "AMIGO",
+      "pos": "substantivo",
+      "meaning": "Pessoa ligada a outra por laços de estima, confiança, lealdade e afeição recíproca.",
+      "example": "“Um verdadeiro amigo aparece justamente nos momentos mais difíceis.”"
+    },
+    {
+      "word": "ANTES",
+      "pos": "advérbio",
+      "meaning": "Em tempo anterior ou precedente; em primeiro lugar ou de preferência.",
+      "example": "“Revise todo o texto antes de enviar a versão final.”"
+    },
+    {
+      "word": "AREIA",
+      "pos": "substantivo",
+      "meaning": "Conjunto de partículas finas de rochas e minerais encontrado em praias, rios e desertos.",
+      "example": "“Caminhamos descalços pela areia úmida ao entardecer.”"
+    },
+    {
+      "word": "ARROZ",
+      "pos": "substantivo",
+      "meaning": "Planta gramínea cultivada em terrenos alagados e seu grão alimentício, base da culinária brasileira.",
+      "example": "“O aroma do arroz soltinho recém-feito tomou conta da cozinha.”"
+    },
+    {
+      "word": "AUDAZ",
+      "pos": "adjetivo",
+      "meaning": "Que demonstra ousadia, coragem, intrepidez e destemor diante de desafios ou riscos.",
+      "example": "“O plano era audaz, mas tinha grandes chances de funcionar.”"
+    },
+    {
+      "word": "AVIÃO",
+      "pos": "substantivo",
+      "meaning": "Aeronave mais pesada que o ar, dotada de asas fixas e propulsão para transporte aéreo.",
+      "example": "“O avião decolou pontualmente acima das nuvens.”"
+    },
+    {
+      "word": "BANCO",
+      "pos": "substantivo",
+      "meaning": "Assento comprido sem encosto; instituição financeira que guarda e movimenta dinheiro.",
+      "example": "“Sentamos no banco da praça para conversar depois do expediente.”"
+    },
+    {
+      "word": "BARCO",
+      "pos": "substantivo",
+      "meaning": "Embarcação de pequeno ou médio porte utilizada para navegar em rios, lagos ou mares.",
+      "example": "“O barco atravessou o rio calmamente ao amanhecer.”"
+    },
+    {
+      "word": "BOLSA",
+      "pos": "substantivo",
+      "meaning": "Acessório usado para carregar objetos pessoais; auxílio financeiro concedido a estudantes.",
+      "example": "“Ela guardou o caderno e as chaves dentro da bolsa.”"
+    },
+    {
+      "word": "BRASA",
+      "pos": "substantivo",
+      "meaning": "Carvão ou madeira incandescente sem chama visível, mas que irradia calor intenso.",
+      "example": "“Esperamos a lenha virar brasa para começar a assar a comida.”"
+    },
+    {
+      "word": "BRAVO",
+      "pos": "adjetivo",
+      "meaning": "Corajoso, valente e destemido; também usado para indicar irritação ou ferocidade.",
+      "example": "“O navegador bravo enfrentou a tempestade sem recuar.”"
+    },
+    {
+      "word": "BREVE",
+      "pos": "adjetivo",
+      "meaning": "De curta duração; rápido, conciso, resumido ou que acontecerá logo.",
+      "example": "“Fez um discurso breve, porém muito emocionante.”"
+    },
+    {
+      "word": "CAIXA",
+      "pos": "substantivo",
+      "meaning": "Recipiente rígido geralmente retangular usado para guardar, proteger ou transportar objetos.",
+      "example": "“Encontramos fotografias antigas dentro de uma caixa de madeira.”"
+    },
+    {
+      "word": "CALMA",
+      "pos": "substantivo",
+      "meaning": "Estado de tranquilidade, serenidade e ausência de agitação, pressa ou nervosismo.",
+      "example": "“Manteve a calma mesmo quando o sistema falhou ao vivo.”"
+    },
+    {
+      "word": "CALOR",
+      "pos": "substantivo",
+      "meaning": "Sensação de temperatura elevada; energia térmica ou entusiasmo e acolhimento humano.",
+      "example": "“O calor da tarde pedia uma sombra fresca e água gelada.”"
+    },
+    {
+      "word": "CAMPO",
+      "pos": "substantivo",
+      "meaning": "Extensão de terra rural fora da cidade; terreno gramado para esportes ou área de estudo.",
+      "example": "“Passamos o fim de semana descansando no campo.”"
+    },
+    {
+      "word": "CARNE",
+      "pos": "substantivo",
+      "meaning": "Tecido muscular de animais usado como alimento; polpa suculenta de certos frutos.",
+      "example": "“O tempero deixou a carne macia e muito saborosa.”"
+    },
+    {
+      "word": "CARTA",
+      "pos": "substantivo",
+      "meaning": "Mensagem escrita enviada em envelope; cada lâmina ilustrada de um baralho.",
+      "example": "“Escreveu uma longa carta à mão para contar as novidades.”"
+    },
+    {
+      "word": "CASAL",
+      "pos": "substantivo",
+      "meaning": "Par formado por duas pessoas unidas afetivamente; par de animais macho e fêmea.",
+      "example": "“O casal celebrou dez anos de casamento com uma viagem.”"
+    },
+    {
+      "word": "CHUVA",
+      "pos": "substantivo",
+      "meaning": "Precipitação de gotas de água das nuvens sobre a superfície terrestre.",
+      "example": "“O cheiro de terra molhada anunciou a chegada da chuva.”"
+    },
+    {
+      "word": "CINCO",
+      "pos": "numeral",
+      "meaning": "Número cardinal correspondente à soma de quatro mais um; quinto elemento de uma série.",
+      "example": "“Faltam apenas cinco minutos para o início da sessão.”"
+    },
+    {
+      "word": "CIRCO",
+      "pos": "substantivo",
+      "meaning": "Espetáculo itinerante sob lona com acrobatas, malabaristas, palhaços e artistas.",
+      "example": "“A lona colorida do circo iluminou a praça da cidade.”"
+    },
+    {
+      "word": "CLARO",
+      "pos": "adjetivo",
+      "meaning": "Bem iluminado, luminoso e transparente; fácil de entender, evidente e sem dúvidas.",
+      "example": "“O regulamento do torneio foi muito claro desde o início.”"
+    },
+    {
+      "word": "COBRA",
+      "pos": "substantivo",
+      "meaning": "Réptil ofídio de corpo alongado e sem patas; pessoa muito experiente em determinado assunto.",
+      "example": "“A cobra deslizou silenciosamente por entre as folhas secas.”"
+    },
+    {
+      "word": "COISA",
+      "pos": "substantivo",
+      "meaning": "Qualquer objeto inanimado, fato, assunto ou entidade cuja denominação exata não se especifica.",
+      "example": "“Cada coisa naquela oficina tinha seu lugar exato.”"
+    },
+    {
+      "word": "COMER",
+      "pos": "verbo",
+      "meaning": "Ingerir alimentos sólidos para nutrir-se; fazer uma refeição.",
+      "example": "“Depois da caminhada, paramos para comer frutas frescas.”"
+    },
+    {
+      "word": "CORPO",
+      "pos": "substantivo",
+      "meaning": "Estrutura física de um ser vivo; porção limitada de matéria ou conjunto organizado de pessoas.",
+      "example": "“O descanso é essencial para a recuperação do corpo e da mente.”"
+    },
+    {
+      "word": "COURO",
+      "pos": "substantivo",
+      "meaning": "Pele de animal tratada e curtida para fabricar calçados, bolsas, cintos e revestimentos.",
+      "example": "“O diário antigo tinha uma capa resistente de couro marrom.”"
+    },
+    {
+      "word": "CRIAR",
+      "pos": "verbo",
+      "meaning": "Dar existência a algo novo; inventar, conceber artisticamente ou educar e cuidar.",
+      "example": "“Ela gosta de criar mundos e personagens em seus cadernos.”"
+    },
+    {
+      "word": "DANÇA",
+      "pos": "substantivo",
+      "meaning": "Arte de movimentar o corpo ritmicamente, geralmente ao som de música, como expressão cultural.",
+      "example": "“A dança tradicional emocionou todos os espectadores.”"
+    },
+    {
+      "word": "DEIXA",
+      "pos": "substantivo",
+      "meaning": "Palavra ou gesto que serve de sinal para alguém agir ou falar; oportunidade oportuna.",
+      "example": "“O ator aguardava nos bastidores a deixa certa para entrar em cena.”"
+    },
+    {
+      "word": "DENTE",
+      "pos": "substantivo",
+      "meaning": "Estrutura dura e calcificada na boca usada para mastigar; cada ponta de uma engrenagem ou pente.",
+      "example": "“O sorriso da criança mostrava o primeiro dente de leite.”"
+    },
+    {
+      "word": "DISCO",
+      "pos": "substantivo",
+      "meaning": "Objeto plano e circular; suporte de gravação musical ou peça lançada em provas de atletismo.",
+      "example": "“Colocou um disco de vinil clássico para tocar na vitrola.”"
+    },
+    {
+      "word": "DOCES",
+      "pos": "substantivo",
+      "meaning": "Alimentos preparados com açúcar, mel ou frutas; iguarias servidas como sobremesa.",
+      "example": "“A mesa da festa estava repleta de doces caseiros.”"
+    },
+    {
+      "word": "DRAMA",
+      "pos": "substantivo",
+      "meaning": "Gênero teatral ou literário focado em conflitos humanos intensos; acontecimento comovente.",
+      "example": "“O filme é um drama envolvente sobre escolhas e recomeços.”"
+    },
+    {
+      "word": "DUPLO",
+      "pos": "adjetivo",
+      "meaning": "Que contém duas vezes a mesma quantidade; composto por duas partes iguais ou paralelas.",
+      "example": "“A porta tinha vidro duplo para isolar o barulho da rua.”"
+    },
+    {
+      "word": "ERRAR",
+      "pos": "verbo",
+      "meaning": "Cometer falha ou engano; não acertar o alvo ou desviar-se do caminho correto.",
+      "example": "“Errar faz parte do aprendizado quando se tenta algo inédito.”"
+    },
+    {
+      "word": "ESTAR",
+      "pos": "verbo",
+      "meaning": "Encontrar-se em determinado lugar, estado transitório, condição ou situação.",
+      "example": "“É muito bom estar cercado de pessoas que apoiam nossas ideias.”"
+    },
+    {
+      "word": "ÉTICA",
+      "pos": "substantivo",
+      "meaning": "Conjunto de valores e princípios morais que orientam a conduta humana em sociedade.",
+      "example": "“A ética profissional é indispensável em qualquer área.”"
+    },
+    {
+      "word": "FALAR",
+      "pos": "verbo",
+      "meaning": "Expressar pensamentos ou sentimentos por meio de palavras articuladas; conversar.",
+      "example": "“Precisamos falar abertamente sobre os próximos passos.”"
+    },
+    {
+      "word": "FARTA",
+      "pos": "adjetivo",
+      "meaning": "Abundante, copiosa e bem suprida; que tem alimento ou recursos em grande quantidade.",
+      "example": "“A colheita deste ano foi farta e garantiu o sustento de todos.”"
+    },
+    {
+      "word": "FEBRE",
+      "pos": "substantivo",
+      "meaning": "Elevação da temperatura corporal acima do normal; grande agitação ou entusiasmo coletivo.",
+      "example": "“Com repouso e hidratação, a febre baixou durante a noite.”"
+    },
+    {
+      "word": "FELIZ",
+      "pos": "adjetivo",
+      "meaning": "Que sente alegria, contentamento e bem-estar; afortunado ou bem-sucedido.",
+      "example": "“Ficou muito feliz ao ver seu projeto ganhar vida.”"
+    },
+    {
+      "word": "FESTA",
+      "pos": "substantivo",
+      "meaning": "Reunião alegre para celebrar uma data especial, conquista ou tradição cultural.",
+      "example": "“A festa junina reuniu vizinhos de todas as idades.”"
+    },
+    {
+      "word": "FILME",
+      "pos": "substantivo",
+      "meaning": "Obra cinematográfica composta por sequência de imagens em movimento; película fotográfica.",
+      "example": "“O filme prendeu a atenção da plateia do começo ao fim.”"
+    },
+    {
+      "word": "FINAL",
+      "pos": "substantivo",
+      "meaning": "Conclusão, término ou desfecho de algo; última partida decisiva de um campeonato.",
+      "example": "“O final da história surpreendeu todos os leitores.”"
+    },
+    {
+      "word": "FIRME",
+      "pos": "adjetivo",
+      "meaning": "Estável, sólido e seguro; que mantém suas convicções sem vacilar.",
+      "example": "“Manteve o passo firme mesmo na subida mais íngreme.”"
+    },
+    {
+      "word": "FOLHA",
+      "pos": "substantivo",
+      "meaning": "Órgão verde das plantas responsável pela fotossíntese; lâmina fina de papel.",
+      "example": "“Desenhou o esboço inicial em uma folha em branco.”"
+    },
+    {
+      "word": "FORÇA",
+      "pos": "substantivo",
+      "meaning": "Capacidade física ou moral de agir, resistir ou superar dificuldades; vigor.",
+      "example": "“Foi preciso muita força de vontade para recomeçar do zero.”"
+    },
+    {
+      "word": "FORTE",
+      "pos": "adjetivo",
+      "meaning": "Que possui vigor físico, resistência ou intensidade elevada; resistente e sólido.",
+      "example": "“Uma estrutura forte suporta até os ventos mais intensos.”"
+    },
+    {
+      "word": "FRASE",
+      "pos": "substantivo",
+      "meaning": "Conjunto de palavras organizadas que expressam um sentido completo.",
+      "example": "“Aquela única frase resumiu perfeitamente toda a ideia.”"
+    },
+    {
+      "word": "FRIOS",
+      "pos": "substantivo",
+      "meaning": "Alimentos servidos em baixa temperatura, como queijos e embutidos fatiados.",
+      "example": "“Prepararam uma tábua de frios e pães para receber os convidados.”"
+    },
+    {
+      "word": "FUGAZ",
+      "pos": "adjetivo",
+      "meaning": "Que passa muito depressa; passageiro, breve e efêmero.",
+      "example": "“O brilho do cometa no céu noturno foi belo, porém fugaz.”"
+    },
+    {
+      "word": "GARRA",
+      "pos": "substantivo",
+      "meaning": "Unha curva e afiada de certos animais; determinação, empenho e valentia.",
+      "example": "“A equipe jogou com muita garra até o apito final.”"
+    },
+    {
+      "word": "GASTO",
+      "pos": "substantivo",
+      "meaning": "Despesa financeira realizada; desgaste provocado pelo uso contínuo de algo.",
+      "example": "“Controlar cada gasto ajuda a manter o orçamento equilibrado.”"
+    },
+    {
+      "word": "GENRO",
+      "pos": "substantivo",
+      "meaning": "Marido da filha em relação aos pais desta.",
+      "example": "“O genro ajudou a organizar o almoço de domingo da família.”"
+    },
+    {
+      "word": "GENTE",
+      "pos": "substantivo",
+      "meaning": "Conjunto de pessoas; seres humanos ou população de um lugar.",
+      "example": "“A praça estava cheia de gente acompanhando a apresentação.”"
+    },
+    {
+      "word": "GLOBO",
+      "pos": "substantivo",
+      "meaning": "Corpo esférico; representação em escala do planeta Terra.",
+      "example": "“Girou o globo terrestre para mostrar onde ficava o arquipélago.”"
+    },
+    {
+      "word": "GOSTO",
+      "pos": "substantivo",
+      "meaning": "Sentido do paladar; preferência estética, estilo pessoal ou prazer em fazer algo.",
+      "example": "“Cada artista desenvolve seu próprio gosto e traço com o tempo.”"
+    },
+    {
+      "word": "GRATO",
+      "pos": "adjetivo",
+      "meaning": "Que sente reconhecimento e gratidão por um favor, ajuda ou gentileza recebida.",
+      "example": "“Sou muito grato a todos que testaram o jogo e enviaram sugestões.”"
+    },
+    {
+      "word": "GRUPO",
+      "pos": "substantivo",
+      "meaning": "Reunião de pessoas, animais ou objetos com características ou objetivos em comum.",
+      "example": "“O grupo se reuniu para planejar as próximas etapas do projeto.”"
+    },
+    {
+      "word": "GUIAR",
+      "pos": "verbo",
+      "meaning": "Mostrar o caminho, orientar, conduzir ou servir de referência para alguém.",
+      "example": "“As estrelas ajudavam os antigos navegadores a guiar seus navios.”"
+    },
+    {
+      "word": "HONRA",
+      "pos": "substantivo",
+      "meaning": "Princípio ético que leva alguém a agir com retidão, lealdade e respeito próprio.",
+      "example": "“Para ele, cumprir a palavra dada era uma questão de honra.”"
+    },
+    {
+      "word": "IDEIA",
+      "pos": "substantivo",
+      "meaning": "Representação mental de algo; pensamento criativo, plano ou solução concebida pela mente.",
+      "example": "“Tive uma ótima ideia para resolver o problema de espaço.”"
+    },
+    {
+      "word": "IGUAL",
+      "pos": "adjetivo",
+      "meaning": "Que tem a mesma natureza, valor, forma ou medida; idêntico ou equivalente.",
+      "example": "“Os dois lados da balança tinham exatamente o peso igual.”"
+    },
+    {
+      "word": "ÍMPAR",
+      "pos": "adjetivo",
+      "meaning": "Número inteiro não divisível por dois; algo único, extraordinário e sem igual.",
+      "example": "“Foi uma oportunidade ímpar de aprender diretamente com mestres.”"
+    },
+    {
+      "word": "JOGAR",
+      "pos": "verbo",
+      "meaning": "Participar de um jogo ou esporte; lançar ou arremessar algo.",
+      "example": "“Reunimos os amigos na sexta-feira à noite para jogar RPG.”"
+    },
+    {
+      "word": "JOVEM",
+      "pos": "adjetivo",
+      "meaning": "Que está na juventude; novo, recente e cheio de energia.",
+      "example": "“A jovem ilustradora apresentou seu portfólio na exposição.”"
+    },
+    {
+      "word": "JUSTO",
+      "pos": "adjetivo",
+      "meaning": "Que age conforme a justiça, a imparcialidade e a razão; exato ou bem ajustado.",
+      "example": "“Todos concordaram que o resultado da disputa foi justo.”"
+    },
+    {
+      "word": "LARGO",
+      "pos": "adjetivo",
+      "meaning": "Que tem grande largura ou amplitude; folgado, amplo ou extensa praça urbana.",
+      "example": "“A avenida possui um passeio largo arborizado.”"
+    },
+    {
+      "word": "LEITE",
+      "pos": "substantivo",
+      "meaning": "Líquido branco nutritivo produzido pelas glândulas mamárias dos mamíferos.",
+      "example": "“Tomou uma xícara de café com leite antes de sair.”"
+    },
+    {
+      "word": "LENTO",
+      "pos": "adjetivo",
+      "meaning": "Que se move ou acontece devagar; pausado e sem pressa.",
+      "example": "“O processo artesanal é lento, mas garante acabamento impecável.”"
+    },
+    {
+      "word": "LIVRO",
+      "pos": "substantivo",
+      "meaning": "Conjunto de folhas impressas ou digitais reunidas em volume contendo uma obra literária ou técnica.",
+      "example": "“Este livro mudou a forma como enxergo a história.”"
+    },
+    {
+      "word": "LUGAR",
+      "pos": "substantivo",
+      "meaning": "Espaço ocupado ou que pode ser ocupado por algo ou alguém; localidade ou posição.",
+      "example": "“Encontramos um lugar silencioso na biblioteca para estudar.”"
+    },
+    {
+      "word": "LUTAR",
+      "pos": "verbo",
+      "meaning": "Combater, esforçar-se intensamente ou persistir para alcançar um objetivo.",
+      "example": "“É preciso lutar pelos direitos e pela valorização da arte.”"
+    },
+    {
+      "word": "MAGRO",
+      "pos": "adjetivo",
+      "meaning": "Que tem pouca gordura corporal; esguio, fino ou de pouco rendimento.",
+      "example": "“O gato magro saltou com agilidade sobre o muro.”"
+    },
+    {
+      "word": "MAIOR",
+      "pos": "adjetivo",
+      "meaning": "Que supera outro em tamanho, quantidade, intensidade ou importância.",
+      "example": "“A maior conquista da equipe foi concluir tudo no prazo.”"
+    },
+    {
+      "word": "MAMÃE",
+      "pos": "substantivo",
+      "meaning": "Forma carinhosa e afetiva de chamar a mãe.",
+      "example": "“A criança correu para mostrar o desenho para a mamãe.”"
+    },
+    {
+      "word": "MANGA",
+      "pos": "substantivo",
+      "meaning": "Fruto tropical doce e aromático; parte da roupa que cobre o braço.",
+      "example": "“Colhemos manga madura diretamente do pé no quintal.”"
+    },
+    {
+      "word": "MARCA",
+      "pos": "substantivo",
+      "meaning": "Sinal distintivo, vestígio ou símbolo que identifica um produto, obra ou registro.",
+      "example": "“Cada criador deixa sua marca pessoal naquilo que constrói.”"
+    },
+    {
+      "word": "MASSA",
+      "pos": "substantivo",
+      "meaning": "Mistura pastosa usada na culinária ou construção; quantidade de matéria de um corpo.",
+      "example": "“Deixou a massa do pão descansar até dobrar de volume.”"
+    },
+    {
+      "word": "MEDIR",
+      "pos": "verbo",
+      "meaning": "Determinar a extensão, quantidade, dimensão ou intensidade de algo com uma unidade padrão.",
+      "example": "“Use a régua para medir exatamente a largura da moldura.”"
+    },
+    {
+      "word": "MEDO",
+      "pos": "substantivo",
+      "meaning": "Emoção natural de alerta diante de um perigo real ou imaginário; receio.",
+      "example": "“Sentiu um pouco de medo antes de subir ao palco, mas logo se acalmou.”"
+    },
+    {
+      "word": "MENTE",
+      "pos": "substantivo",
+      "meaning": "Conjunto das faculdades intelectuais, consciência, pensamento e memória.",
+      "example": "“Uma mente curiosa está sempre fazendo boas perguntas.”"
+    },
+    {
+      "word": "MESMO",
+      "pos": "adjetivo",
+      "meaning": "Idêntico, exatamente igual; que não mudou ou próprio.",
+      "example": "“Escolhemos o mesmo caminho da semana passada.”"
+    },
+    {
+      "word": "METAL",
+      "pos": "substantivo",
+      "meaning": "Elemento químico sólido, brilhante e bom condutor de calor e eletricidade, como ferro e ouro.",
+      "example": "“A fechadura antiga era feita de um metal pesado e resistente.”"
+    },
+    {
+      "word": "MISTO",
+      "pos": "adjetivo",
+      "meaning": "Formado pela mistura de elementos diferentes; variado ou combinado.",
+      "example": "“O coral misto reunia vozes graves e agudas em harmonia.”"
+    },
+    {
+      "word": "MORAR",
+      "pos": "verbo",
+      "meaning": "Habitar, residir ou viver de forma permanente em determinado local.",
+      "example": "“Sempre quis morar perto de uma área verde.”"
+    },
+    {
+      "word": "MUNDO",
+      "pos": "substantivo",
+      "meaning": "O planeta Terra e tudo o que nele existe; universo ou esfera de atividade.",
+      "example": "“A literatura nos permite viajar pelo mundo sem sair do lugar.”"
+    },
+    {
+      "word": "MUSGO",
+      "pos": "substantivo",
+      "meaning": "Planta pequena e aveludada que cresce sobre pedras, troncos e solos úmidos.",
+      "example": "“As pedras próximas à cachoeira estavam cobertas de musgo verde.”"
+    },
+    {
+      "word": "NADAR",
+      "pos": "verbo",
+      "meaning": "Deslocar-se na água por meio de movimentos coordenados do corpo.",
+      "example": "“Aprender a nadar traz segurança e excelente condicionamento físico.”"
+    },
+    {
+      "word": "NOBRE",
+      "pos": "adjetivo",
+      "meaning": "Que possui elevado caráter moral, generosidade e dignidade; também designa títulos de aristocracia.",
+      "example": "“Foi uma atitude nobre abrir mão do prêmio em favor da equipe.”"
+    },
+    {
+      "word": "NOITE",
+      "pos": "substantivo",
+      "meaning": "Período do dia compreendido entre o pôr do sol e o amanhecer.",
+      "example": "“O céu estrelado deixava a noite ainda mais silenciosa.”"
+    },
+    {
+      "word": "NUNCA",
+      "pos": "advérbio",
+      "meaning": "Em tempo algum; jamais ou de modo nenhum.",
+      "example": "“Nunca é tarde para começar a aprender uma nova habilidade.”"
+    },
+    {
+      "word": "NUVEM",
+      "pos": "substantivo",
+      "meaning": "Massa visível de minúsculas gotas de água ou cristais de gelo suspensa na atmosfera.",
+      "example": "“Uma nuvem dourada refletia os últimos raios do sol.”"
+    },
+    {
+      "word": "OBTER",
+      "pos": "verbo",
+      "meaning": "Conseguir, alcançar ou conquistar algo por meio de esforço, pedido ou mérito.",
+      "example": "“Trabalhou duro para obter aprovação no concurso.”"
+    },
+    {
+      "word": "OLHAR",
+      "pos": "verbo",
+      "meaning": "Dirigir os olhos para ver algo com atenção; observar ou examinar.",
+      "example": "“Vale a pena olhar a paisagem do alto da colina.”"
+    },
+    {
+      "word": "ONTEM",
+      "pos": "advérbio",
+      "meaning": "No dia imediatamente anterior ao dia de hoje; em passado recente.",
+      "example": "“Terminamos os testes da nova interface ontem à noite.”"
+    },
+    {
+      "word": "ORDEM",
+      "pos": "substantivo",
+      "meaning": "Organização metódica; sequência lógica, disciplina ou determinação formal.",
+      "example": "“Manter os arquivos em ordem facilita muito o trabalho em equipe.”"
+    },
+    {
+      "word": "OUTRO",
+      "pos": "pronome",
+      "meaning": "Diferente daquele que foi mencionado; distinto, diverso ou adicional.",
+      "example": "“Se esse caminho estiver bloqueado, tentaremos outro.”"
+    },
+    {
+      "word": "PADRE",
+      "pos": "substantivo",
+      "meaning": "Sacerdote ordenado na Igreja Católica encarregado de celebrar cultos e orientar fiéis.",
+      "example": "“O padre abriu as portas da igreja histórica para a visitação.”"
+    },
+    {
+      "word": "PALCO",
+      "pos": "substantivo",
+      "meaning": "Estrado elevado em teatros e casas de espetáculo onde os artistas se apresentam.",
+      "example": "“As luzes do palco se acenderam assim que a cortina subiu.”"
+    },
+    {
+      "word": "PAPEL",
+      "pos": "substantivo",
+      "meaning": "Folha fabricada com fibras vegetais para escrever ou imprimir; função desempenhada por alguém.",
+      "example": "“Anotou as regras no papel antes de programar o protótipo.”"
+    },
+    {
+      "word": "PARAR",
+      "pos": "verbo",
+      "meaning": "Interromper um movimento ou atividade; cessar ou permanecer em repouso.",
+      "example": "“Decidimos parar por alguns minutos para apreciar a vista.”"
+    },
+    {
+      "word": "PARTO",
+      "pos": "substantivo",
+      "meaning": "Ato de dar à luz; nascimento de um bebê.",
+      "example": "“Toda a equipe médica acompanhou o parto com cuidado.”"
+    },
+    {
+      "word": "PASSO",
+      "pos": "substantivo",
+      "meaning": "Movimento de colocar um pé adiante do outro ao andar; etapa de um processo.",
+      "example": "“Cada pequeno passo aproxima você da conclusão do projeto.”"
+    },
+    {
+      "word": "PASTA",
+      "pos": "substantivo",
+      "meaning": "Capa dobrada para guardar documentos; diretório digital ou substância cremosa.",
+      "example": "“Organize o HTML, o CSS e o JSON dentro da mesma pasta.”"
+    },
+    {
+      "word": "PEDRA",
+      "pos": "substantivo",
+      "meaning": "Matéria mineral dura e sólida; fragmento de rocha.",
+      "example": "“A ponte antiga foi construída inteiramente com pedra talhada.”"
+    },
+    {
+      "word": "PEIXE",
+      "pos": "substantivo",
+      "meaning": "Animal vertebrado aquático que respira por brânquias e possui nadadeiras.",
+      "example": "“O peixe dourado nadava tranquilamente no lago cristalino.”"
+    },
+    {
+      "word": "PENSO",
+      "pos": "verbo",
+      "meaning": "Flexão do verbo pensar: refletir, raciocinar ou formar uma opinião sobre algo.",
+      "example": "“Sempre penso duas vezes antes de tomar uma decisão definitiva.”"
+    },
+    {
+      "word": "PERTO",
+      "pos": "advérbio",
+      "meaning": "A pouca distância no espaço ou no tempo; próximo.",
+      "example": "“A estação de trem fica bem perto da praça central.”"
+    },
+    {
+      "word": "PESCA",
+      "pos": "substantivo",
+      "meaning": "Atividade de capturar peixes e outros animais aquáticos para alimentação ou lazer.",
+      "example": "“A pesca artesanal é tradição importante nas comunidades ribeirinhas.”"
+    },
+    {
+      "word": "PILHA",
+      "pos": "substantivo",
+      "meaning": "Conjunto de objetos empilhados uns sobre os outros; dispositivo gerador de energia elétrica.",
+      "example": "“Havia uma pilha de livros esperando para serem catalogados.”"
+    },
+    {
+      "word": "PLENO",
+      "pos": "adjetivo",
+      "meaning": "Completo, inteiro, absoluto; que atingiu seu estado máximo de realização.",
+      "example": "“Ela estava em pleno domínio do palco durante a apresentação.”"
+    },
+    {
+      "word": "PODER",
+      "pos": "substantivo",
+      "meaning": "Capacidade, faculdade ou autoridade para agir, decidir ou influenciar.",
+      "example": "“O conhecimento tem o poder de transformar realidades.”"
+    },
+    {
+      "word": "PONTE",
+      "pos": "substantivo",
+      "meaning": "Construção que permite atravessar rios, vales ou obstáculos; ligação entre duas partes.",
+      "example": "“A ponte liga os dois lados da cidade sobre o rio.”"
+    },
+    {
+      "word": "PORCO",
+      "pos": "substantivo",
+      "meaning": "Mamífero doméstico de focinho achatado criado na pecuária; suíno.",
+      "example": "“O porco descansava na sombra fresca do sítio.”"
+    },
+    {
+      "word": "PORTA",
+      "pos": "substantivo",
+      "meaning": "Abertura na parede por onde se entra ou sai de um recinto e a peça que a fecha.",
+      "example": "“Bateu suavemente na porta antes de entrar no escritório.”"
+    },
+    {
+      "word": "POSSE",
+      "pos": "substantivo",
+      "meaning": "Ato de possuir ou deter algo; cerimônia em que alguém assume um cargo oficial.",
+      "example": "“A posse da nova diretoria ocorreu no auditório principal.”"
+    },
+    {
+      "word": "PRAIA",
+      "pos": "substantivo",
+      "meaning": "Faixa de areia ou pedras situada à beira do mar, de um rio ou de um lago.",
+      "example": "“O som das ondas na praia trazia uma sensação imediata de paz.”"
+    },
+    {
+      "word": "PRATO",
+      "pos": "substantivo",
+      "meaning": "Recipiente raso onde se serve comida; preparação culinária específica.",
+      "example": "“A moqueca é o prato mais pedido daquele restaurante.”"
+    },
+    {
+      "word": "PRETO",
+      "pos": "adjetivo",
+      "meaning": "Que tem a cor mais escura de todas, resultante da ausência ou absorção total da luz.",
+      "example": "“O gato preto dormia enrolado sobre o tapete.”"
+    },
+    {
+      "word": "PRIMO",
+      "pos": "substantivo",
+      "meaning": "Filho do tio ou da tia; número natural divisível apenas por um e por si mesmo.",
+      "example": "“Meu primo me ensinou a jogar xadrez durante as férias.”"
+    },
+    {
+      "word": "PROVA",
+      "pos": "substantivo",
+      "meaning": "Exame escolar ou avaliação; evidência concreta que demonstra a verdade de um fato.",
+      "example": "“Estudou a semana inteira e tirou nota máxima na prova.”"
+    },
+    {
+      "word": "PUDER",
+      "pos": "verbo",
+      "meaning": "Flexão do verbo poder no futuro do subjuntivo: tiver possibilidade ou permissão.",
+      "example": "“Quando puder, envie seu parecer sobre o documento.”"
+    },
+    {
+      "word": "PUXAR",
+      "pos": "verbo",
+      "meaning": "Trazer algo para perto de si exercendo tração ou força.",
+      "example": "“No cabo de guerra, cada lado tenta puxar a corda com firmeza.”"
+    },
+    {
+      "word": "QUASE",
+      "pos": "advérbio",
+      "meaning": "Por pouco; aproximadamente, perto de acontecer ou de estar completo.",
+      "example": "“O jogo já está quase pronto para ser publicado.”"
+    },
+    {
+      "word": "RÁDIO",
+      "pos": "substantivo",
+      "meaning": "Meio de comunicação que transmite sons por ondas eletromagnéticas; aparelho receptor.",
+      "example": "“Ouvíamos as notícias da manhã pelo rádio da cozinha.”"
+    },
+    {
+      "word": "RAIVA",
+      "pos": "substantivo",
+      "meaning": "Sentimento intenso de irritação, indignação ou revolta diante de algo injusto.",
+      "example": "“Respirou fundo para deixar a raiva passar antes de responder.”"
+    },
+    {
+      "word": "RAPAZ",
+      "pos": "substantivo",
+      "meaning": "Homem jovem; moço ou adolescente.",
+      "example": "“O rapaz entregou a encomenda com muita educação.”"
+    },
+    {
+      "word": "RASGO",
+      "pos": "substantivo",
+      "meaning": "Abertura ou corte feito ao rasgar tecido ou papel; gesto súbito de generosidade ou talento.",
+      "example": "“Teve um rasgo de genialidade ao resolver o enigma.”"
+    },
+    {
+      "word": "RAZÃO",
+      "pos": "substantivo",
+      "meaning": "Faculdade humana de pensar, julgar e compreender logicamente; motivo ou fundamento.",
+      "example": "“Você tem toda razão em pedir mais tempo para revisar.”"
+    },
+    {
+      "word": "REDOR",
+      "pos": "substantivo",
+      "meaning": "Espaço que circunda algo; contorno, cercania ou arredores.",
+      "example": "“Todos se sentaram ao redor da fogueira para ouvir histórias.”"
+    },
+    {
+      "word": "REINO",
+      "pos": "substantivo",
+      "meaning": "Território governado por um rei ou rainha; grande divisão da natureza.",
+      "example": "“O mapa mostrava as montanhas e cidades do antigo reino.”"
+    },
+    {
+      "word": "RESTO",
+      "pos": "substantivo",
+      "meaning": "Aquilo que sobra de um todo; diferença em uma subtração ou divisão.",
+      "example": "“Aproveitamos o resto da tarde para caminhar no parque.”"
+    },
+    {
+      "word": "RITMO",
+      "pos": "substantivo",
+      "meaning": "Sucessão regular de sons, movimentos ou eventos ao longo do tempo; cadência.",
+      "example": "“A música tinha um ritmo contagiante que animou toda a sala.”"
+    },
+    {
+      "word": "RODAR",
+      "pos": "verbo",
+      "meaning": "Girar em torno de um eixo; circular, percorrer caminhos ou executar um programa.",
+      "example": "“O dado começou a rodar sobre o feltro verde da mesa.”"
+    },
+    {
+      "word": "ROSTO",
+      "pos": "substantivo",
+      "meaning": "Parte anterior da cabeça humana onde ficam olhos, nariz e boca; face.",
+      "example": "“Um sorriso iluminou seu rosto ao descobrir a resposta.”"
+    },
+    {
+      "word": "RUSSO",
+      "pos": "adjetivo",
+      "meaning": "Relativo à Rússia, ao seu povo ou ao idioma oficial falado nesse país.",
+      "example": "“Leu um romance russo clássico traduzido para o português.”"
+    },
+    {
+      "word": "SABER",
+      "pos": "verbo",
+      "meaning": "Ter conhecimento, informação ou domínio prático sobre algo.",
+      "example": "“É importante saber ouvir antes de tirar conclusões.”"
+    },
+    {
+      "word": "SAGAZ",
+      "pos": "adjetivo",
+      "meaning": "Que tem facilidade para compreender e perceber as coisas com rapidez; perspicaz, astuto e inteligente.",
+      "example": "“A investigadora foi sagaz ao notar o detalhe que ninguém mais viu.”"
+    },
+    {
+      "word": "SALVO",
+      "pos": "adjetivo",
+      "meaning": "Livre de perigo ou dano; ileso, protegido ou exceto.",
+      "example": "“Todos os tripulantes chegaram a salvo ao porto.”"
+    },
+    {
+      "word": "SANTO",
+      "pos": "adjetivo",
+      "meaning": "Considerado sagrado, puro ou digno de veneração religiosa.",
+      "example": "“O remédio caseiro parecia ter um efeito santo contra o resfriado.”"
+    },
+    {
+      "word": "SAÚDE",
+      "pos": "substantivo",
+      "meaning": "Estado de completo bem-estar físico, mental e social; vigor do organismo.",
+      "example": "“Alimentação equilibrada e sono regular são pilares da saúde.”"
+    },
+    {
+      "word": "SECAR",
+      "pos": "verbo",
+      "meaning": "Retirar a umidade ou a água de algo; enxugar ou tornar-se seco.",
+      "example": "“Estendemos as roupas no varal para secar ao sol.”"
+    },
+    {
+      "word": "SEGUIR",
+      "pos": "verbo",
+      "meaning": "Ir atrás ou continuar em frente por um caminho; obedecer a uma orientação.",
+      "example": "“Decidimos seguir a trilha sinalizada até o mirante.”"
+    },
+    {
+      "word": "SELVA",
+      "pos": "substantivo",
+      "meaning": "Floresta densa e fechada, geralmente tropical, com vegetação exuberante.",
+      "example": "“Os exploradores registraram espécies raras no coração da selva.”"
+    },
+    {
+      "word": "SENSO",
+      "pos": "substantivo",
+      "meaning": "Capacidade de julgar com prudência e clareza; discernimento ou juízo.",
+      "example": "“Agir com bom senso evita conflitos desnecessários.”"
+    },
+    {
+      "word": "SÉRIO",
+      "pos": "adjetivo",
+      "meaning": "Que demonstra gravidade, responsabilidade e comprometimento; que não é brincadeira.",
+      "example": "“Precisamos ter uma conversa séria sobre os prazos.”"
+    },
+    {
+      "word": "SINAL",
+      "pos": "substantivo",
+      "meaning": "Gesto, símbolo, som ou indício usado para transmitir aviso ou informação.",
+      "example": "“A fumaça no horizonte era sinal de um acampamento próximo.”"
+    },
+    {
+      "word": "SOBRA",
+      "pos": "substantivo",
+      "meaning": "Parte que excede ou permanece após o uso ou consumo de algo.",
+      "example": "“Não houve sobra de ingressos para a estreia da peça.”"
+    },
+    {
+      "word": "SOLTO",
+      "pos": "adjetivo",
+      "meaning": "Livre, desamarrado ou desprendido; ágil e desembaraçado.",
+      "example": "“O cachorro corria solto pelo gramado do quintal.”"
+    },
+    {
+      "word": "SONHO",
+      "pos": "substantivo",
+      "meaning": "Sequência de imagens e sensações durante o sono; desejo intenso ou aspiração de vida.",
+      "example": "“Abrir a própria livraria sempre foi seu maior sonho.”"
+    },
+    {
+      "word": "SORTE",
+      "pos": "substantivo",
+      "meaning": "Acaso favorável; boa fortuna ou destino.",
+      "example": "“Desejo boa sorte a todos os participantes do torneio.”"
+    },
+    {
+      "word": "SUAVE",
+      "pos": "adjetivo",
+      "meaning": "Macio, delicado, agradável aos sentidos e sem aspereza.",
+      "example": "“Uma brisa suave soprava pela varanda no fim da tarde.”"
+    },
+    {
+      "word": "SUBIR",
+      "pos": "verbo",
+      "meaning": "Ir para um lugar mais alto; ascender, elevar-se ou aumentar de nível.",
+      "example": "“Levamos meia hora para subir até o topo da escadaria.”"
+    },
+    {
+      "word": "SUJAR",
+      "pos": "verbo",
+      "meaning": "Tornar sujo, manchar ou cobrir de poeira, tinta ou barro.",
+      "example": "“É impossível pintar com aquarela sem sujar um pouco os dedos.”"
+    },
+    {
+      "word": "SUMIR",
+      "pos": "verbo",
+      "meaning": "Desaparecer da vista ou deixar de ser encontrado; ocultar-se.",
+      "example": "“As chaves parecem sumir justamente quando estamos com pressa.”"
+    },
+    {
+      "word": "SUTIL",
+      "pos": "adjetivo",
+      "meaning": "Delicado, fino ou quase imperceptível; que exige sensibilidade ou atenção para ser notado.",
+      "example": "“Havia uma diferença sutil entre as duas versões da pintura.”"
+    },
+    {
+      "word": "TARDE",
+      "pos": "substantivo",
+      "meaning": "Parte do dia compreendida entre o meio-dia e o anoitecer.",
+      "example": "“Passamos a tarde inteira desenhando no ateliê.”"
+    },
+    {
+      "word": "TCHAU",
+      "pos": "interjeição",
+      "meaning": "Expressão informal usada para despedir-se de alguém.",
+      "example": "“Deu um aceno rápido e disse tchau antes de embarcar.”"
+    },
+    {
+      "word": "TEMPO",
+      "pos": "substantivo",
+      "meaning": "Duração contínua dos acontecimentos; época ou condições atmosféricas.",
+      "example": "“O tempo passa rápido quando estamos imersos em um bom projeto.”"
+    },
+    {
+      "word": "TENAZ",
+      "pos": "adjetivo",
+      "meaning": "Persistente, obstinado e firme; que não desiste facilmente diante dos obstáculos.",
+      "example": "“Com esforço tenaz, conseguiu concluir a maratona.”"
+    },
+    {
+      "word": "TENSO",
+      "pos": "adjetivo",
+      "meaning": "Esticado, rígido ou marcado por ansiedade e expectativa.",
+      "example": "“O momento da jogada decisiva deixou todos em silêncio tenso.”"
+    },
+    {
+      "word": "TERMO",
+      "pos": "substantivo",
+      "meaning": "Palavra ou expressão com sentido específico; limite, fim ou documento formal de compromisso.",
+      "example": "“Assinamos o termo de acordo antes de iniciar o projeto.”"
+    },
+    {
+      "word": "TERRA",
+      "pos": "substantivo",
+      "meaning": "Solo onde pisamos e cultivamos plantas; o planeta em que vivemos.",
+      "example": "“As sementes brotaram rapidamente na terra fértil.”"
+    },
+    {
+      "word": "TESTE",
+      "pos": "substantivo",
+      "meaning": "Experiência ou verificação prática feita para avaliar o funcionamento de algo.",
+      "example": "“Faremos um teste com jogadores reais neste fim de semana.”"
+    },
+    {
+      "word": "TINTA",
+      "pos": "substantivo",
+      "meaning": "Substância líquida ou pastosa colorida usada para pintar, desenhar ou imprimir.",
+      "example": "“O contraste entre o papel branco e a tinta azul destacou o traço.”"
+    },
+    {
+      "word": "TIRAR",
+      "pos": "verbo",
+      "meaning": "Retirar, remover ou extrair algo de onde estava.",
+      "example": "“Conseguiu tirar uma lição valiosa daquela experiência.”"
+    },
+    {
+      "word": "TOCAR",
+      "pos": "verbo",
+      "meaning": "Entrar em contato físico com algo; executar música em um instrumento.",
+      "example": "“Aprendeu a tocar violão praticando um pouco todos os dias.”"
+    },
+    {
+      "word": "TOMAR",
+      "pos": "verbo",
+      "meaning": "Segurar com as mãos, beber, ingerir ou assumir uma decisão.",
+      "example": "“Vamos tomar um café antes de revisar o código.”"
+    },
+    {
+      "word": "TORRE",
+      "pos": "substantivo",
+      "meaning": "Construção alta e estreita; peça do jogo de xadrez que se move em linha reta.",
+      "example": "“Do alto da torre via-se todo o vale ao redor.”"
+    },
+    {
+      "word": "TRAMA",
+      "pos": "substantivo",
+      "meaning": "Enredo de uma narrativa; conjunto de fios entrelaçados de um tecido ou plano secreto.",
+      "example": "“A trama do romance prende o leitor até a última página.”"
+    },
+    {
+      "word": "TREVO",
+      "pos": "substantivo",
+      "meaning": "Planta herbácea de folhas trifoliadas; o raríssimo trevo de quatro folhas simboliza sorte.",
+      "example": "“Encontrou um pequeno trevo no jardim e guardou dentro do livro.”"
+    },
+    {
+      "word": "TRIBO",
+      "pos": "substantivo",
+      "meaning": "Comunidade social unida por laços culturais, históricos e linguísticos.",
+      "example": "“As histórias ancestrais da tribo eram transmitidas oralmente.”"
+    },
+    {
+      "word": "TROCA",
+      "pos": "substantivo",
+      "meaning": "Permuta de um objeto, ideia ou serviço por outro.",
+      "example": "“A troca de experiências entre artistas enriquece toda a comunidade.”"
+    },
+    {
+      "word": "TURMA",
+      "pos": "substantivo",
+      "meaning": "Grupo de alunos da mesma classe; conjunto de amigos ou companheiros de trabalho.",
+      "example": "“A turma inteira participou da exposição cultural.”"
+    },
+    {
+      "word": "TURNO",
+      "pos": "substantivo",
+      "meaning": "Período determinado de trabalho ou estudo; vez de cada jogador agir em uma partida.",
+      "example": "“No seu turno, você pode jogar uma carta ou comprar do baralho.”"
+    },
+    {
+      "word": "UNIÃO",
+      "pos": "substantivo",
+      "meaning": "Ato ou efeito de juntar partes em um todo; aliança, harmonia e solidariedade entre pessoas.",
+      "example": "“A união dos moradores transformou o bairro.”"
+    },
+    {
+      "word": "UNIDO",
+      "pos": "adjetivo",
+      "meaning": "Ligado, junto e solidário; que atua em harmonia com outros.",
+      "example": "“Um grupo unido supera qualquer obstáculo com mais facilidade.”"
+    },
+    {
+      "word": "URUBU",
+      "pos": "substantivo",
+      "meaning": "Ave de rapina americana de plumagem escura conhecida por planar aproveitando correntes térmicas.",
+      "example": "“O urubu planava alto no céu azul sem bater as asas.”"
+    },
+    {
+      "word": "USADO",
+      "pos": "adjetivo",
+      "meaning": "Que já foi utilizado anteriormente; não novo ou gasto pelo uso.",
+      "example": "“Comprou um livro usado em ótimo estado no sebo do centro.”"
+    },
+    {
+      "word": "VAGAR",
+      "pos": "verbo",
+      "meaning": "Andar sem destino fixo; passear livremente ou ficar disponível.",
+      "example": "“Gostava de vagar pelas ruas antigas observando a arquitetura.”"
+    },
+    {
+      "word": "VALOR",
+      "pos": "substantivo",
+      "meaning": "Importância, mérito ou utilidade de algo; preço ou coragem moral.",
+      "example": "“A obra humana tem um valor que nenhuma máquina substitui.”"
+    },
+    {
+      "word": "VAPOR",
+      "pos": "substantivo",
+      "meaning": "Estado gasoso da água ou de outro líquido submetido ao calor.",
+      "example": "“O vapor subia da chaleira anunciando que a água havia fervido.”"
+    },
+    {
+      "word": "VAZIO",
+      "pos": "adjetivo",
+      "meaning": "Que não contém nada em seu interior; desocupado ou oco.",
+      "example": "“O teatro ainda estava vazio uma hora antes do espetáculo.”"
+    },
+    {
+      "word": "VEADO",
+      "pos": "substantivo",
+      "meaning": "Mamífero cervídeo ágil, de pernas finas e galhadas ramificadas nos machos.",
+      "example": "“O veado atravessou a clareira e desapareceu entre as árvores.”"
+    },
+    {
+      "word": "VELHO",
+      "pos": "adjetivo",
+      "meaning": "Que tem muita idade ou existe há longo tempo; antigo.",
+      "example": "“O velho relógio da sala ainda marcava as horas com precisão.”"
+    },
+    {
+      "word": "VENDA",
+      "pos": "substantivo",
+      "meaning": "Ato de comercializar algo mediante pagamento; pequeno comércio ou faixa sobre os olhos.",
+      "example": "“A venda direta valoriza o trabalho do artesão local.”"
+    },
+    {
+      "word": "VERDE",
+      "pos": "adjetivo",
+      "meaning": "Da cor da relva e das folhas; fruto ainda não maduro.",
+      "example": "“A letra ficou verde indicando que está na posição exata.”"
+    },
+    {
+      "word": "VERSO",
+      "pos": "substantivo",
+      "meaning": "Cada linha de um poema; o lado oposto à frente de uma folha ou moeda.",
+      "example": "“Escreveu uma dedicatória no verso da fotografia.”"
+    },
+    {
+      "word": "VESTE",
+      "pos": "substantivo",
+      "meaning": "Peça de roupa ou traje usado para vestir o corpo.",
+      "example": "“O personagem usava uma veste longa de linho escuro.”"
+    },
+    {
+      "word": "VIGOR",
+      "pos": "substantivo",
+      "meaning": "Força física ou mental; energia, disposição intensa ou validade legal de uma norma.",
+      "example": "“Após descansar nas férias, voltou ao trabalho com total vigor.”"
+    },
+    {
+      "word": "VIVER",
+      "pos": "verbo",
+      "meaning": "Ter vida; existir, experimentar momentos e habitar.",
+      "example": "“Viver com propósito torna cada dia mais significativo.”"
+    },
+    {
+      "word": "VULTO",
+      "pos": "substantivo",
+      "meaning": "Forma imprecisa vista na penumbra ou à distância; figura notável ou importância.",
+      "example": "“Viu um vulto passar rapidamente pela janela no fim da noite.”"
+    }
+  ],
+  "validGuesses": []
+}
